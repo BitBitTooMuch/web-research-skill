@@ -27,7 +27,7 @@ It learns patterns and never copies a site. Sites that block automated visits ar
 
 **With the skills CLI (Claude Code, Codex, Cursor and other agents):**
 ```bash
-npx skills add GITHUB-USER/web-research-skill
+npx skills add BitBitTooMuch/web-research-skill
 ```
 
 **By hand (Claude Code):** copy `skills/web-research` to `~/.claude/skills/web-research`.
